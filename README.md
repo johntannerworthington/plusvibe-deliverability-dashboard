@@ -202,7 +202,7 @@ other threshold sits in its rule's own lines, under a comment that states it.
 - **It does not read anyone's spam folder.** It reads replies, automatic replies and bounces and works back from
   them. When it says a sender is behind, the next step is the placement test from the lesson: your real copy, then one
   or two short plain sentences, from that same mailbox to a test inbox. This folder does not run placement tests.
-- **A single mailbox rarely gets a verdict.** At about 25 emails a day, one mailbox needs weeks of sending before the
+- **A single mailbox rarely gets a verdict.** At about 15 emails a day, one mailbox needs weeks of sending before the
   comparison has enough replies to say anything. In our own account fewer than one mailbox in five had enough, against
   more than a third of the sending domains and every tag that shared campaigns with another. Read sending domains and
   tags first, and tag your mailboxes in PlusVibe by supplier or by batch: the tag comparison is the strongest one

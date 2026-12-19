@@ -104,7 +104,7 @@ when all of them are attached for the whole week. If the student changed the mai
 a week, the old and the new ones emailed different parts of the list on different days, and a gap between them may
 be the list. Ask about that before you call a sender burned.
 
-**Single mailboxes rarely get a verdict.** At about 25 emails a day, the others predict 5 replies for one mailbox only
+**Single mailboxes rarely get a verdict.** At about 15 emails a day, the others predict 5 replies for one mailbox only
 after weeks of sending. Sending domains and tags get there much sooner. Tell the student to tag mailboxes in PlusVibe
 by supplier or by batch: the tag comparison is the strongest one this folder makes.
 

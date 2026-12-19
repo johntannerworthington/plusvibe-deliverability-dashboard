@@ -70,7 +70,7 @@ CATEGORIES = [
     ("Security gateway or company policy", re.compile(r"mimecast|proofpoint|barracuda|sophos|XGEMAIL|trend ?micro|messagelabs|symantec|forcepoint|ironport|fortimail|spamtitan|hornetsecurity|security policies|envelope blocked|host network not allowed|ERS-Blocked|policy restrictions|AUP#|cloudfilter", re.I)),
     ("Sending domain blocklisted or poor reputation", re.compile(r"spamhaus|surbl|uribl|\bdbl\b|blocklist|block list|blacklist|black list|listed (on|by|in|at)|blocked using|poor reputation|reputation of", re.I)),
     ("Address or domain not found", re.compile(r"RecipientNotFound|not found|does not exist|doesn't exist|no such user|unknown recipient|unknown user|user unknown|invalid recipient|marked as invalid|no mailbox|mailbox is disabled|mailbox unavailable|is inactive|Recipient address rejected: Access denied|5\.4\.1\b|no mail-enabled subscriptions|hosted tenant|couldn't be found|recipient rejected|5\.1\.1\b|5\.1\.10|Domain Name System|remote server couldn't be made|Relay access denied", re.I)),
-    ("Mailbox full or temporary failure", re.compile(r"mailbox full|inbox full|quota|delivery incomplete|temporary problem|message expired|try again", re.I)),
+    ("Mailbox full or temporary failure", re.compile(r"mailbox full|inbox full|inbox is full|out of storage|quota|delivery incomplete|temporary problem|message expired|try again", re.I)),
     ("Rejected as spam", re.compile(r"spam|blocked|block list|blacklist|reputation|policy|5\.7\.\d|denied|unsolicited|junk|dmarc|spf|dkim|barracuda|proofpoint|mimecast|spamhaus|surbl|AUP#", re.I)),
 ]
 BLOCKED_CATEGORIES = {"Sending mailbox restricted by Microsoft", "Security gateway or company policy",
