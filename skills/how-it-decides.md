@@ -38,6 +38,12 @@ together:
 That is the rule of the lesson this folder belongs to, and every rule below that reads "both kinds of reply" uses it.
 It is a sign, not proof. Only a test inbox shows where one email landed.
 
+The lesson's one exception: follow-ups. An automatic reply usually goes out once, to the first email a person gets,
+so a campaign that has moved on to its follow-ups gets fewer automatic replies, and later fewer replies of both
+kinds, with nothing wrong. Compare first emails with first emails. "Against the others" does that. The graphs, "Total
+before that" and "Change" count every email, follow-ups included, so before you call a fall on those spam, ask
+whether the campaigns just moved on to their follow-ups.
+
 ## The verdict for each receiving system
 
 `judge_systems`. Each system is compared with Google recipients, over the same sending.

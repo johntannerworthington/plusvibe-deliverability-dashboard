@@ -180,7 +180,8 @@ Every line on the page comes from a rule with numbers in it, and every rule is w
 - **Two signals, read together.** Replies people wrote say an email was seen and wanted. Automatic replies (out of
   office and the like) say it reached a mailbox, whoever it was for, because mail systems generally do not send them
   for mail that went to junk. Both low: the mail is probably not arriving. Only people's replies low: it is arriving,
-  so look at the offer, the list and the copy.
+  so look at the offer, the list and the copy. One exception: follow-ups get fewer automatic replies, and later
+  fewer of both kinds, with nothing wrong, so compare first emails with first emails ("Against the others" does).
 - **Received by.** PlusVibe labels a lead Google, Microsoft or Other. Many companies put a security gateway
   (Proofpoint, Mimecast, Barracuda) in front of their mail, and the system in front is the one that decides whether
   your email arrives. Step 2 reads each recipient domain's public mail-server record to find it.
@@ -222,7 +223,9 @@ other threshold sits in its rule's own lines, under a comment that states it.
   your own (see spamhaus.com for the terms), which goes after `SPAMHAUS_DQS_KEY=`.
 - **DKIM is looked for under the usual names.** Google Workspace publishes its key under `google` and Microsoft 365
   under `selector1` and `selector2`, unless whoever set the domain up chose another name. A key under another name
-  cannot be seen from outside, so "no DKIM key found" is one to check, not a verdict.
+  cannot be seen from outside, so "no DKIM key found" is one to check, not a verdict. On any other mail host the
+  name cannot be known at all: when no key is under one of the common names, the Setup page says "DKIM not seen,
+  check with your host" and does not count it as missing.
 - **Holidays.** Replies dip in a holiday week and part of them arrive in the days after. The "replies dropped" rule
   knows the main US holidays and says so. It does not know yours.
 - **"Ruled out" means ruled out for your account, on this data.** The Diagnosis page tests causes on your own sending.
